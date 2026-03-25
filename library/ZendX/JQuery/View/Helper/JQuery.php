@@ -51,6 +51,8 @@ require_once "ZendX/JQuery/View/Helper/JQuery/Container.php";
  */
 class ZendX_JQuery_View_Helper_JQuery extends Zend_View_Helper_Abstract
 {
+    public $_container;
+
     /**
      * @var Zend_View_Interface
      */
